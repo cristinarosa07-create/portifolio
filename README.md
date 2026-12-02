@@ -3,7 +3,7 @@
 Site de portfólio profissional desenvolvido para reunir os meus projetos práticos em desenvolvimento web, a minha formação académica e os meus contactos profissionais.
 
 ## 🔗 Acesso online
-- **Portfólio no ar:** https://cristinarosa07-create.github.io/portfolio/
+- **Portfólio no ar:** https://cristinarosa07-create.github.io/portifolio/
 
 ## 🛠️ Tecnologias utilizadas
 - **HTML5** (estrutura semântica)
