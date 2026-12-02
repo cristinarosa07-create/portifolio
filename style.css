@@ -149,3 +149,45 @@ h2 {
   padding: 24px 0;
   font-size: 0.9rem;
 }
+
+:root {
+  --roxo-escuro: #2e1065;
+  --roxo-principal: #6d28d9;
+  --verde-agua: #0d9488;
+  --verde-agua-claro: #ccfbf1;
+  --fundo-pagina: #f8fafc;
+  --fundo-cartao: #ffffff;
+  --texto-principal: #1e293b;
+  --texto-secundario: #475569;
+}
+
+body {
+  background-color: var(--fundo-pagina);
+  color: var(--texto-principal);
+}
+
+header {
+  background: linear-gradient(135deg, var(--roxo-escuro), var(--roxo-principal));
+  color: #ffffff;
+}
+
+.fundo-suave {
+  background-color: var(--verde-agua-claro);
+}
+
+.cartao {
+  background-color: var(--fundo-cartao);
+  border-top: 4px solid var(--verde-agua);
+}
+
+.links-cartao a,
+.links-contacto a {
+  background-color: var(--roxo-principal);
+  color: #ffffff;
+}
+
+.links-cartao a:hover,
+.links-contacto a:hover {
+  background-color: var(--verde-agua);
+  color: #ffffff;
+}
